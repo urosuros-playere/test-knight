@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://bnv0oclos84yl"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" unique_id=1303038956]
+polygon = PackedVector2Array(-4, 0, 4, 0, 4, -6, -4, -6)
